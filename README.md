@@ -9,7 +9,7 @@
 | | Link |
 |---|---|
 | GitHub repository | https://github.com/KomalKhan776/CST-435-Seq-Sight |
-| Streamlit Cloud (UI) | TODO: `https://<app>.streamlit.app` |
+| Streamlit Cloud (UI) | https://deghkaupwdxzynuzjhugapp.streamlit.app/ |
 | Render.com (API) | https://seq-sight-api-nk4t.onrender.com |
 | Supabase project reference | https://supabase.com/dashboard/project/hkcdzfvgmkjlpyldvwgt |
 | Product presentation (video) | TODO: video link |
