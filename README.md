@@ -8,10 +8,10 @@
 
 | | Link |
 |---|---|
-| GitHub repository | #https://github.com/KomalKhan776/CST-435-Seq-Sight |
+| GitHub repository | https://github.com/KomalKhan776/CST-435-Seq-Sight |
 | Streamlit Cloud (UI) | TODO: `https://<app>.streamlit.app` |
 | Render.com (API) | TODO: `https://<service>.onrender.com` (Swagger UI at `/docs`) |
-| Supabase project reference | TODO: `<project-ref>` (`https://<project-ref>.supabase.co`) |
+| Supabase project reference | https://supabase.com/dashboard/project/hkcdzfvgmkjlpyldvwgt |
 | Product presentation (video) | TODO: video link |
 | Engineering report | [Engineering Report](#engineering-report) (in this README) |
 
