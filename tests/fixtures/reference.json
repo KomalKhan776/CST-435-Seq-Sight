@@ -1,0 +1,133 @@
+{
+ "runs": {
+  "lstm": "5562eb23-fb04-47c0-b7dd-70f2c4bee589",
+  "attention": "bda672d1-a3fd-44b7-8a12-efa2f7ae5df7"
+ },
+ "cases": [
+  {
+   "text": "The acting was wonderful and the plot kept me guessing until the last scene.",
+   "model": "attention",
+   "label": "positive",
+   "p_positive": 0.999764,
+   "tokens": [
+    "the",
+    "acting",
+    "was",
+    "wonderful",
+    "and",
+    "the",
+    "plot",
+    "kept",
+    "me",
+    "guessing",
+    "until",
+    "the",
+    "last",
+    "scene"
+   ],
+   "cls": [
+    0.05616,
+    0.0102,
+    0.04714,
+    0.04318,
+    0.29918,
+    0.03144,
+    0.01011,
+    0.0925,
+    0.10322,
+    0.04179,
+    0.05133,
+    0.08423,
+    0.01059,
+    0.05205,
+    0.06689
+   ]
+  },
+  {
+   "text": "I have rarely been this bored; the jokes fall flat and the ending is lazy.",
+   "model": "attention",
+   "label": "negative",
+   "p_positive": 0.000209,
+   "tokens": [
+    "i",
+    "have",
+    "rarely",
+    "been",
+    "this",
+    "bored",
+    "the",
+    "jokes",
+    "fall",
+    "flat",
+    "and",
+    "the",
+    "ending",
+    "is",
+    "lazy"
+   ],
+   "cls": [
+    0.04911,
+    0.02592,
+    0.04429,
+    0.03533,
+    0.10896,
+    0.01806,
+    0.17662,
+    0.00879,
+    0.07628,
+    0.06752,
+    0.06205,
+    0.02807,
+    0.00926,
+    0.16223,
+    0.01757,
+    0.10994
+   ]
+  },
+  {
+   "text": "The acting was wonderful and the plot kept me guessing until the last scene.",
+   "model": "lstm",
+   "label": "positive",
+   "p_positive": 0.84531,
+   "tokens": [
+    "the",
+    "acting",
+    "was",
+    "wonderful",
+    "and",
+    "the",
+    "plot",
+    "kept",
+    "me",
+    "guessing",
+    "until",
+    "the",
+    "last",
+    "scene"
+   ]
+  },
+  {
+   "text": "I have rarely been this bored; the jokes fall flat and the ending is lazy.",
+   "model": "lstm",
+   "label": "negative",
+   "p_positive": 0.02688,
+   "tokens": [
+    "i",
+    "have",
+    "rarely",
+    "been",
+    "this",
+    "bored",
+    "the",
+    "jokes",
+    "fall",
+    "flat",
+    "and",
+    "the",
+    "ending",
+    "is",
+    "lazy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# Shared training budget for BOTH models (the matched-conditions contract).
+# api/training.py loads this file; --epochs / --seed on the command line override it.
+seed: 13
+epochs: 6
+batch_size: 64
+lr: 0.002
+weight_decay: 0.01
+clip: 1.0
+patience: 2
+vocab_size: 20000
+optimizer: AdamW
+loss: cross_entropy
+early_stopping: best val accuracy, patience 2
+model_configs:
+  lstm:
+    d_model: 128
+    hidden: 96
+    dropout: 0.3
+    bidirectional: true
+  attention:
+    d_model: 128
+    d_ff: 256
+    dropout: 0.3
+    max_len: 257      # 256 words + <cls>
