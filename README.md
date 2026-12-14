@@ -1,4 +1,4 @@
-# Seq-Sight: sentiment scoring with attention explanations
+# Seq-Sight: sentiment scoring with attention
 
 ![CI](https://github.com/TODO-USER/seq-sight/actions/workflows/ci.yml/badge.svg)
 
@@ -21,7 +21,7 @@ The campus operations team collects thousands of free-text answers in student su
 Seq-Sight scores each answer as positive or negative, shows **which words drove the score**, says plainly when it is
 unsure, and stores every prediction so the weekly review can audit what the model said and which model said it.
 
-### Why variant B (sentiment) and not A (forecasting)
+### Why variant B (sentiment)
 
 * The customer's question ("which words drove the result?") has a direct, readable answer in a word heatmap; hourly
   temperature attention is harder for a non-specialist to interpret.
