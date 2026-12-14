@@ -10,10 +10,10 @@
 |---|---|
 | GitHub repository | https://github.com/KomalKhan776/CST-435-Seq-Sight |
 | Streamlit Cloud (UI) | TODO: `https://<app>.streamlit.app` |
-| Render.com (API) | TODO: `https://<service>.onrender.com` (Swagger UI at `/docs`) |
+| Render.com (API) | https://seq-sight-api-nk4t.onrender.com |
 | Supabase project reference | https://supabase.com/dashboard/project/hkcdzfvgmkjlpyldvwgt |
 | Product presentation (video) | TODO: video link |
-| Engineering report | [Engineering Report](#engineering-report) (in this README) |
+| Engineering report | [Engineering Report](#engineering-report) (in README) |
 
 ## Pitch
 
