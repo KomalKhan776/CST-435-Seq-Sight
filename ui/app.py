@@ -305,6 +305,7 @@ with tabs[3]:
     if rows:
         df = pd.DataFrame(rows)
         df["created_at"] = pd.to_datetime(df["created_at"], format="ISO8601", utc=True)
+        view = df[["id", "created_at", "model_type", "predicted_value_or_label", "confidence", "uncertain",
                    "n_tokens", "latency_ms", "input_hash", "served_by_run_id"]].rename(
             columns={"predicted_value_or_label": "label", "served_by_run_id": "run_id"})
         c1, c2, c3 = st.columns(3)
